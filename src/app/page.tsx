@@ -49,7 +49,7 @@ export default function Home() {
         <input
           className="border w-full mt-2 rounded p-2 border-gray-200"
           type="text"
-          placeholder="From"
+          placeholder="From (must be from 'cpadin790@gmail.com')"
           value={mailInfo.from}
           onChange={(e) =>
             setMailInfo({
